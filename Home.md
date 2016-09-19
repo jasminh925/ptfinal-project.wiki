@@ -1,7 +1,6 @@
-# '''
-Hackbright Academy: Intro to Programming 
-Project: What's for Dinner? 
-Author: JH
+# Hackbright Academy: Intro to Programming 
+## Project: "What's for Dinner?" 
+### Author: JH
 Flask web app that finds recipes through ingredients search and Yummly API
 
 Background:
@@ -9,4 +8,3 @@ Recipe Finder "What's for Dinner" was inspired by a recipe sharing Facebook grou
 
 Technology Code Features: Python, CSS, Flask, API
 API Used: Yummly 
-'''#
