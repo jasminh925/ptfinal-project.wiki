@@ -1,3 +1,4 @@
+'''
 Hackbright Academy: Intro to Programming 
 Project: What's for Dinner? 
 Author: JH
